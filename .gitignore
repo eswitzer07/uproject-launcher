@@ -1,0 +1,40 @@
+# Local user data
+projects.json
+Project.ini
+SteamConfig.ini
+settings.json
+config.json
+*.local.*
+
+# Optional third-party tools placed next to the launcher
+/T3Code/
+/Steamworks_SDK/
+/steamcmd/
+
+# Logs, traces and generated output
+*.log
+*.utrace
+/_Builds/
+/_Traces/
+*.vdf
+
+# Backups and temp files
+*.bak
+*.bak-*
+*.tmp
+*.temp
+*.orig
+*~
+~$*
+
+# OS / editor files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.suo
+*.user

@@ -1,0 +1,12 @@
+{
+    "projects":  [
+                     {
+                         "name":  "MyGame",
+                         "root":  "..\\MyGameRoot"
+                     },
+                     {
+                         "name":  "OtherGame",
+                         "root":  "D:\\UnrealProjects\\OtherGame"
+                     }
+                 ]
+}
