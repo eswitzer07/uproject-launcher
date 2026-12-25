@@ -1,0 +1,3 @@
+[submodule "AgentConfig/external/tstack"]
+	path = AgentConfig/external/tstack
+	url = https://github.com/t3dotgg/tstack.git

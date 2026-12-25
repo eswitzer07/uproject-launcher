@@ -10,6 +10,7 @@ config.json
 /T3Code/
 /Steamworks_SDK/
 /steamcmd/
+/CLIProxyAPI/
 
 # Logs, traces and generated output
 *.log
