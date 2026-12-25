@@ -7,10 +7,8 @@ config.json
 *.local.*
 
 # Optional third-party tools placed next to the launcher
-/T3Code/
 /Steamworks_SDK/
 /steamcmd/
-/CLIProxyAPI/
 
 # Logs, traces and generated output
 *.log

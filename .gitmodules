@@ -1,3 +1,9 @@
 [submodule "AgentConfig/external/tstack"]
 	path = AgentConfig/external/tstack
 	url = https://github.com/t3dotgg/tstack.git
+[submodule "T3Code"]
+	path = T3Code
+	url = https://github.com/pingdotgg/t3code.git
+[submodule "CLIProxyAPI"]
+	path = CLIProxyAPI
+	url = https://github.com/router-for-me/CLIProxyAPI.git
